@@ -1,0 +1,4 @@
+Software is a set of programs, instructions that tell a computer or phone what to do,
+it has a something called software development life cycle SDLC , and it consist of 6 section
+which are analyses, design, development, testing, deployment and maintenance. the project
+management of SDLC has two type agile and waterfall. agile is the best because it is fast and we cany easily change the requirement.

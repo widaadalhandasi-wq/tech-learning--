@@ -1,0 +1,13 @@
+Git commands git init – Creates a new Git repository in your folder.
+
+git clone URL – Copies an existing repository from a server to your computer.
+
+git status – Shows the current state of your files (modified, staged, etc.).
+
+git add filename – Adds a file to the staging area (prepares it for commit).
+
+git commit -m "message" – Saves your changes with a message.
+
+git push – Uploads your commits to the remote repository (GitHub, GitLab, etc.).
+
+git pull – Downloads the latest changes from a remote repository.

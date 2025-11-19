@@ -1,0 +1,4 @@
+There are several types of software for example System Software, Application Software, Programming Software
+Middleware, Firmware. System Software Helps the computer work. Application Software Programs you use to do tasks,
+Programming Software Programs you use to do tasks, Middleware Tools used to write and create programs,
+firmware Small software inside devices.

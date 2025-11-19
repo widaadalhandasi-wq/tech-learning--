@@ -1,0 +1,55 @@
+dotnet-stack in terms of frontend, backend, and database. The .NET stack is a Microsoft technology stack used for building web applications, desktop apps, and more.
+
+1. Frontend – ASP.NET / Blazor / HTML/CSS/JS
+
+Role: The frontend is what users interact with—the user interface of your application.
+
+Technologies:
+
+ASP.NET MVC / Razor Pages: Server-rendered web pages using C# with HTML templates.
+
+Blazor: Modern option for building interactive web UIs using C# instead of JavaScript.
+
+HTML, CSS, JavaScript: Used for styling and adding client-side behavior.
+
+Key Features:
+
+Can render pages on the server (ASP.NET MVC) or dynamically in the browser (Blazor WebAssembly).
+
+Interacts with backend APIs to fetch or send data.
+
+Example: A user fills a registration form on a webpage built with Razor Pages or Blazor.
+
+2. Backend – ASP.NET Core
+
+Role: The backend handles the server logic, processes requests, and communicates with the database.
+
+ASP.NET Core: A cross-platform, high-performance framework for building web APIs and server-side apps.
+
+Key Features:
+
+Handles HTTP requests and routes them to appropriate controllers.
+
+Implements business logic, authentication, and validation.
+
+Sends responses back to the frontend in JSON, HTML, or other formats.
+
+Example: The backend receives a login request, verifies credentials, and responds with success or failure.
+
+3. Database – SQL Server / Other DBs
+
+Role: Stores and manages application data.
+
+SQL Server: The most common database used with the .NET stack; relational DBMS with structured tables.
+
+Other Options: PostgreSQL, MySQL, or even NoSQL databases like MongoDB can also be used.
+
+Key Features:
+
+Relational data storage with tables, rows, and columns.
+
+Supports complex queries using SQL.
+
+Integrates easily with Entity Framework (ORM for .NET) for object-relational mapping.
+
+Example: User information, orders, or product data stored in SQL Server tables and queried via the backend.
