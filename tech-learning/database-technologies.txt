@@ -1,0 +1,49 @@
+database-technologies
+
+1. MySQL
+
+Type: Relational Database (SQL)
+
+Data Model: Tables with rows and columns
+
+Query Language: SQL (Structured Query Language)
+
+Strengths:
+
+Mature and widely used
+
+Strong consistency
+
+Easy to set up and use
+
+2. MongoDB
+
+Type: NoSQL Database (Document-oriented)
+
+Data Model: JSON-like documents (BSON)
+
+Query Language: MongoDB Query Language (MQL)
+
+Strengths:
+
+Flexible schema, good for unstructured data
+
+Easy horizontal scaling (sharding)
+
+High performance for large datasets
+
+3. PostgreSQL
+
+Type: Relational Database (SQL)
+
+Data Model: Tables with rows and columns, supports advanced types like JSON, arrays
+
+Query Language: SQL (supports advanced features like window functions)
+
+Strengths:
+
+Strong ACID compliance (reliable transactions)
+
+Supports complex queries and advanced data types
+
+Extensible (custom functions, full-text search, GIS support)
