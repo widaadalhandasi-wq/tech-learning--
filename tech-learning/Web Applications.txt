@@ -1,4 +1,0 @@
-A web application is a software program that runs in a web browser instead of being installed directly on your computer or phone.
-You access it through the internet using a URL (for example, using Chrome, Edge, or Firefox).
-Most of the processing and data storage happens on web server. Examples of Web Applications Gmail, Google Docs, 
-Online shopping websites (Amazon, eBay), Social media platforms (Instagram Web, Facebook
