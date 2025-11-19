@@ -1,0 +1,61 @@
+backend-technologies
+
+1. Node.js
+
+Type: JavaScript runtime built on Chrome’s V8 engine.
+
+Key Features:
+
+Event-driven, non-blocking I/O for high performance.
+
+Ideal for real-time applications (chat apps, streaming).
+
+Single language for frontend and backend (JavaScript).
+
+2. Python
+
+Type: General-purpose, interpreted programming language.
+
+Key Features:
+
+Easy-to-read syntax, beginner-friendly.
+
+Rich libraries for web development (Django, Flask), data science, AI/ML.
+
+3. PHP
+
+Type: Server-side scripting language mainly for web development.
+
+Key Features:
+
+Designed for creating dynamic web pages.
+
+Works seamlessly with databases like MySQL.
+
+Java
+
+Type: Statically typed, compiled language.
+
+Platform: Runs on JVM (Java Virtual Machine), cross-platform.
+
+Syntax: Strict, verbose, similar to C++.
+
+Use Cases: Enterprise applications, Android apps, large-scale systems, backend servers.
+
+Performance: High performance due to compilation to bytecode and JIT optimization.
+
+Learning Curve: Moderate to steep, especially for beginners.
+
+Ruby
+
+Type: Dynamically typed, interpreted language.
+
+Platform: Runs on Ruby interpreter (MRI or others).
+
+Syntax: Elegant, concise, easy to read and write.
+
+Use Cases: Web development (especially with Ruby on Rails), scripting, automation.
+
+Performance: Generally slower than Java because it’s interpreted, though sufficient for web apps.
+
+Learning Curve: Gentle, beginner-friendly.
