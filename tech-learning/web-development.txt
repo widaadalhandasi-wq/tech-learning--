@@ -1,0 +1,7 @@
+web-development
+
+introduction
+
+Web development is the process of creating websites and web applications that run on the internet. It involves building the structure, design, and functionality of websites using programming languages like HTML, CSS, and JavaScript, along with back-end technologies like Python, PHP, or Node.js. Web development can be divided into front-end development (what users see) and back-end development (server, databases, and application logic). It plays a crucial role in connecting businesses, services, and users through the web.
+conclusion
+In conclusion, web development is the process of building and maintaining websites and web applications, combining both frontend (user interface) and backend (server and database) technologies. It enables businesses, organizations, and individuals to share information, provide services, and interact with users online. With the growing importance of the internet, web development continues to be a vital field that drives innovation, accessibility, and connectivity across the digital world.
